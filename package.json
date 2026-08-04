@@ -10,7 +10,8 @@
     "test": "node --test tests/application/ProductService.test.js",
     "seed": "node src/infrastructure/database/seed.js",
     "db:reset": "node src/infrastructure/database/resetDatabase.js --yes",
-    "check": "node scripts/check-project.js"
+    "check": "node scripts/check-project.js",
+   "import": "node src/infrastructure/database/import.js"
   },
   "engines": {
     "node": ">=18"
